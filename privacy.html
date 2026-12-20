@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidade — vini-agent</title>
+</head>
+<body>
+  <main>
+    <h1>Política de privacidade — vini-agent</h1>
+    <p><strong>Última atualização:</strong> 20 de dezembro de 2026</p>
+
+    <h2>Quem opera</h2>
+    <p>O vini-agent é um software que cada pessoa instala e executa na própria máquina. Não existe servidor central do projeto que receba dados de usuários. O operador de cada instância é a pessoa que a instalou.</p>
+
+    <h2>Dados acessados com o Google Calendar</h2>
+    <p>Quando o operador conecta a própria conta Google, o vini-agent lê e pode editar eventos do calendário dessa conta, pelo escopo <code>https://www.googleapis.com/auth/calendar.events</code>. O token de acesso e o cliente OAuth ficam cifrados no cofre local da instância.</p>
+
+    <h2>Onde os dados ficam</h2>
+    <p>Memória, agendamentos, configurações, credenciais e os dados do Google Calendar ficam na máquina do operador. Dados sensíveis são cifrados em repouso. Nada disso é enviado ao desenvolvedor do projeto.</p>
+
+    <h2>Terceiros</h2>
+    <p>Para responder, o agente envia o conteúdo da conversa ao provedor de modelo escolhido pelo operador (por exemplo, Claude ou OpenCode), conforme a configuração dele. Os canais de mensagem usados (por exemplo, Matrix) e o Google seguem as próprias políticas.</p>
+
+    <h2>Não vendemos nem compartilhamos</h2>
+    <p>O projeto não vende, aluga nem compartilha dados. Não há publicidade nem rastreamento.</p>
+
+    <h2>Revogar e apagar</h2>
+    <p>O operador pode desconectar o Google Calendar a qualquer momento pelo comando <code>vini-agent google disconnect</code>, que revoga o acesso no Google e apaga o token do cofre. Também pode revogar o acesso em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Apagar a instância remove os dados locais.</p>
+
+  </main>
+</body>
+</html>
